@@ -61,7 +61,7 @@ jobs:
             --jq '.workflow_runs[0] | .status == "completed" and .conclusion == "success"' |
             grep -qx true || { echo "::error::Wait for successful CI on this exact commit before deploying."; exit 1; }
       - name: Install Azure Developer CLI
-        uses: Azure/setup-azd@0b7e3a35ab00f2eee7080c845eb39c3f0ebfa553 # v2.4.0
+        uses: Azure/setup-azd@413f112a14d9b57e38ed09d704c451124cd4ff08 # v2.4.1
         with:
           version: '1.34.2'
       - name: Install and verify the Foundry extension
